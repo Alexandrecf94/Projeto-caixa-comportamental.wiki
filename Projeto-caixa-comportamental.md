@@ -11,3 +11,4 @@ Caixas de condiconamento operante são estruturas onde um animal é condicionado
 - Desenvolver algoritmo de aproximações sucessivas e recompensas
 
 ## Códigos do projeto
+- Acesso os códigos [Aqui](https://github.com/Alexandrecf94/ProgISD20202/blob/master/Alexandre/Aula%2004/4%20-%20C%C3%B3digo%20do%20Exerc%C3%ADcio%20contextualizado%204%20-%20Caixa%20de%20condicionamento%20operante.py)
